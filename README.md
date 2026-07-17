@@ -139,11 +139,15 @@ Everything ships as one file (~9,200 lines) — deliberately.
 - [ ] Export & import a full backup as JSON
 - [ ] Add more locales beyond EN / AR
 
-## 📄 License
+## 📄 License & Usage
 
-> ⚠️ **TODO — pick a license.** Without a license file, default copyright applies: others may
-> view the code but have no legal right to use, modify, or distribute it. Add a `LICENSE` file
-> to make your terms explicit.
+**© 2026 Osama Alhamwi — All rights reserved.**
+
+This repository is public so the work can be viewed and evaluated. It is **not** open source:
+no license is granted to use, copy, modify, redistribute, or sell this code or any part of it.
+
+You are welcome to explore the [live app](https://osamahamwy-debug.github.io/namaa-global/)
+and read the source. For commercial licensing or collaboration, please get in touch.
 
 ## 📬 Contact
 
