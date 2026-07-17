@@ -5,12 +5,12 @@
 **A complete personal-development operating system that runs entirely in your browser.**
 No account. No server. No build step. Your data never leaves your device.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-7C3AED?style=for-the-badge)](https://osamahamwy-debug.github.io/namaa-global/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-7C3AED?style=for-the-badge)](https://osama-alhamwi.github.io/namaa-global/)
 [![Built with Vanilla JS](https://img.shields.io/badge/Vanilla_JS-No_Framework-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#-built-with)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-10B981?style=for-the-badge)](#-built-with)
 [![Bilingual](https://img.shields.io/badge/i18n-EN_%7C_AR_RTL-3B82F6?style=for-the-badge)](#-features)
 
-[**🚀 Try it live**](https://osamahamwy-debug.github.io/namaa-global/) · [Features](#-features) · [Getting Started](#-getting-started) · [Architecture](#-architecture-notes)
+[**🚀 Try it live**](https://osama-alhamwi.github.io/namaa-global/) · [Features](#-features) · [Getting Started](#-getting-started) · [Architecture](#-architecture-notes)
 
 <!--
   ADD A SCREENSHOT HERE.
@@ -78,12 +78,12 @@ Namaa is a **single self-contained HTML file**. There is nothing to install, com
 
 ### Option 1 — Just use it
 
-Open the [**live app**](https://osamahamwy-debug.github.io/namaa-global/). That's it.
+Open the [**live app**](https://osama-alhamwi.github.io/namaa-global/). That's it.
 
 ### Option 2 — Run it locally
 
 ```bash
-git clone https://github.com/osamahamwy-debug/namaa-global.git
+git clone https://github.com/osama-alhamwi/namaa-global.git
 cd namaa-global
 ```
 
@@ -146,7 +146,7 @@ Everything ships as one file (~9,200 lines) — deliberately.
 This repository is public so the work can be viewed and evaluated. It is **not** open source:
 no license is granted to use, copy, modify, redistribute, or sell this code or any part of it.
 
-You are welcome to explore the [live app](https://osamahamwy-debug.github.io/namaa-global/)
+You are welcome to explore the [live app](https://osama-alhamwi.github.io/namaa-global/)
 and read the source. For commercial licensing or collaboration, please get in touch.
 
 ## 📬 Contact
@@ -154,4 +154,4 @@ and read the source. For commercial licensing or collaboration, please get in to
 **Osama Alhamwi** — AI Integration Specialist
 📧 info@agilegroup.ai · 🌐 [Agile Group](https://agilegroup.ai)
 
-Project link: <https://github.com/osamahamwy-debug/namaa-global>
+Project link: <https://github.com/osama-alhamwi/namaa-global>
